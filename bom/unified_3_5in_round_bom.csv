@@ -1,0 +1,13 @@
+Part_No,Part_Name,Qty,Material_Spec,Dimensions_Imperial_Metric,OSH_Cut_Operations,Est_Qty1_USD,Est_Batch10_USD
+1,Top_Beam_Half,2,3.50 in OD x 0.120 in A513 Round Tube,59.50 in (1511.3 mm) long,Tube laser square ends + ANSI & splice holes + powder coat,$138,$86
+2,Center_Splice_Insert,1,3.25 in OD x 0.120 in A513 Round Tube,22.00 in (558.8 mm) long (0.010 in slip fit),Tube laser 4x horizontal + 1x vertical holes (raw steel),$36,$21
+3,Upper_Steel_Leg (Tier 2/3),4,3.50 in OD x 0.120 in A513 Round Tube,58.00 in (1473.2 mm) long,Tube laser splice & apex holes + powder coat,$175,$110
+4,Lower_Steel_Leg (Tier 2/3),4,3.50 in OD x 0.120 in A513 Round Tube,38.00 in (965.2 mm) [Direct-Bury: 56.0 in],Tube laser splice & boot holes + powder coat,$118,$74
+5,Leg_Splice_Insert,4,3.25 in OD x 0.120 in A513 Round Tube,18.00 in (457.2 mm) long,Tube laser 4x perpendicular holes (raw steel),$48,$28
+6,Horizontal_Spreader_Bar,2,2.00 in OD x 0.120 in A513 Round Tube,44.00 in (1117.6 mm) long,Tube laser double fishmouth copes + powder coat,$42,$25
+7,Universal_Symmetric_Apex_Hub,2,3/16 in (4.76 mm) HRPO Steel Sheet,16.0 in top sleeve + 14-deg leg pockets + 110x110mm flanges,Sheet laser + CNC bend + M12 PEM nuts + powder coat,$76,$48
+8,Apex_End_Cap_Flange,2,3/16 in (4.76 mm) HRPO Steel Sheet,6.0 in x 6.0 in (152.4 x 152.4 mm),Sheet laser + powder coat (removable for extensions),$18,$11
+9,Double_Shear_Clevis_Hanger,5,3/16 in (4.76 mm) HRPO Steel Sheet,3.50 in ID wrap collar + 1.25 in gap ears (14mm holes),Sheet laser + CNC bend + powder coat (4 swings + 1 center),$45,$28
+10,Elevated_14Deg_Boot_Footplate,4,3/16 in (4.76 mm) HRPO Steel Sheet,"6.0 x 6.0 in base, 14-deg tilt, 1.5 in drainage shelf",Sheet laser + CNC bend + powder coat (concrete/auger/bury),$52,$32
+11,Weld_Free_Hardware_And_Seats,1 pack,"304/316 SS M12 Bolts, Nylocs, Crush Sleeves & 2 Belt Swings","M12x115mm bolts, 13x18mm crush sleeves, 2x EVA swings",Off-the-shelf bulk hardware + seats,$98,$64
+12,Parcel_Shipping,2 boxes,UPS/FedEx Ground (<60 in boxes),2x 60x12x12 in boxes (~88 lbs all-steel / ~44 lbs wood kit),Standard parcel freight,$82,$48
