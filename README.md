@@ -1,8 +1,10 @@
-# OpenSwing (v7) — Unified 3.50" Round Steel & Hybrid Wood Modular Swing System
+# Open-Swingset (v7) — Unified 3.50" Round Steel & Hybrid Wood Modular Swing System
 
-**OpenSwing** is a 100% weld-free, bolt-together modular swing set and backyard play ecosystem engineered for **OSH Cut**, **SendCutSend (SCS)**, and local laser/tube shops worldwide.
+**Open-Swingset** is a modern customizable and extendable swing set. Made to bring reindustrialization into the hands of users using the ingenuity and innovation that the regular American has. This is a 100% weld-free, bolt-together modular swing set and backyard play ecosystem engineered for **OSH Cut**, **SendCutSend (SCS)**, or your local laser/tube shops worldwide.
 
-Every fabricated metal part stays strictly under **59.5 inches (1,511 mm)** so entire kits qualify for automated powder coating and standard parcel shipping, while sharing one universal mounting ecosystem across **Hybrid Wood (`4x4` legs + `3.50"` round steel top)**, **All-Steel Core**, and **All-Steel Pro Commercial** tiers.
+Every fabricated metal part stays strictly under **59.5 inches (1,511 mm)** so entire kits qualify for automated powder coating (and any RAL color) and standard parcel shipping, while sharing one universal mounting ecosystem across **Hybrid Wood (`4x4` legs + `3.50"` round steel top)**, **All-Steel Core**, and **All-Steel Pro Commercial** tiers.
+
+With this swing set you can order (from standard swing set stores) up to 10 diffrent types of swings some even built yourself. From which swing and what type of swing to color to installation type (cement, augers or on land). All with one type of screw to put it together the bolts are already part of the metal.
 
 ## Core Architectural Breakthroughs (v7)
 
@@ -12,6 +14,8 @@ Every fabricated metal part stays strictly under **59.5 inches (1,511 mm)** so e
 4. **Weld-Free Assembly:** Uses standard M12 stainless button-head bolts, Nyloc nuts, pressed PEM clinch nuts, and internal steel crush-prevention spacer sleeves.
 
 ## Structural Tiers
+
+This is broken up into 3 tiers for price availability and performance. They are; hybrid wood and metal using 4x4 beams and custom braces with a industry standard 3.5" bar on top. Steel Core shifts this to circular post which does have connections to make (structurally sound) to make sure it is within 60 inch. Steel Pro changes the metal to stronger as well as the parts. 
 
 | Tier | Top Crossbeam | A-Frame Legs | Bracket Plate | Fasteners | Est. Batch Cost |
 | :--- | :--- | :--- | :--- | :--- | :--- |
